@@ -35,7 +35,7 @@ All rights to the original project—including its visual identity, design, and 
 If you encounter a bug, run into an issue, or have a suggestion, please contact the project developer.
 
 Please respect the project and its development.
-
+Panel password: 133
 ---
 
 **ZenteX INFINITY 1.4.8**
